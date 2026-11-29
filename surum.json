@@ -1,8 +1,28 @@
 {
  "D": {
-  "version": "1.8.5",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v1.8.5/Cadra-Design-Kurulum-1.8.5.exe",
-  "notes": "Akpa, PVC sistemleri, yeni ana sayfa, marka bazlı lisans (eski anahtarlar geçersiz)"
+  "version": "2.7.10",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/Cadra-Design-Kurulum-2.7.10.exe",
+  "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz.",
+  "yama": {
+   "v": "2.7.10",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10.dat",
+   "sha256": "ba0ac96eb8fee89083cedaf3b00d23c4a19324fd636deb562ccc7a4cdb12aaca",
+   "sig": "4n0owNgBJ4Hw0XhqTQflv8MuWEBk06g9aX9lgwDvJOF7iIz1latpXisEQ1I5Yl/oLnjsXbVLMCXcdkDdm6a5BA==",
+   "k": "53711583a909ca84",
+   "min": "2.6.0",
+   "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz."
+  },
+  "yamalar": [
+   {
+    "v": "2.7.10",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10-19336f.dat",
+    "sha256": "f97acf3e13b6b60c3e79529da64f296cfb08d07cc9d20b3e686c91f87f400285",
+    "sig": "PIGzJyAKNA2O/5FhvRcHf9SSrjMsi23+WvwPNFNBFxp/JUseiC9VaX3Rmra2klAQ0KHR9UuJPtgg/Lo+RjMUDA==",
+    "k": "19336f344b076f9c",
+    "min": "2.7.6",
+    "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz."
+   }
+  ]
  },
  "M": {
   "version": "1.1.3",

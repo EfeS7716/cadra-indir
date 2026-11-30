@@ -1,8 +1,8 @@
 {
  "D": {
-  "version": "2.7.10",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/Cadra-Design-Kurulum-2.7.10.exe",
-  "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz.",
+  "version": "2.7.13",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.13/Cadra-Design-Kurulum-2.7.13.exe",
+  "notes": "Yazdır / PDF artık çıktıyı PDF önizlemesi olarak açar (Windows'taki 'önizleme desteklenmiyor' uyarısı giderildi; PDF'ler Belgeler › Cadra Design › PDF klasörüne kaydedilir, doğrudan yazıcı için Shift ile tıklayın). Cam ve kompozit kesimde güçlendirilmiş yerleşim, cam levha fiyatına göre en ucuz plaka seçimi, kapı ek aksesuarları (pompa, panik bar, stoper, kapı altı fırçası) ve vasistas makası, aksesuar sipariş formu, tüm çıktılarda Cadra logosu, katlanır Delik · menfez paneli.",
   "yama": {
    "v": "2.7.10",
    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10.dat",

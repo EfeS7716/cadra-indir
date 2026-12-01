@@ -1,8 +1,8 @@
 {
  "D": {
-  "version": "2.7.10",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/Cadra-Design-Kurulum-2.7.10.exe",
-  "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz.",
+  "version": "2.7.17",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.17/Cadra-Design-Kurulum-2.7.17.exe",
+  "notes": "Kompozit CNC: açılı ve ovalli parçalar gerçek şekillerine göre iç içe yerleşir (oyuntu ve yuvarlak kenar boşluklarına başka parçalar girer, parça arası boşluk korunur); son plakalar yeniden sıkıştırılır. 2.7.16: CNC G kodu penceresinde 'Bizim makine' biçimi ve makine değerleri, ovalli parçalarda G2/G3. DXF'te ovalli parçalar, kapı geliştirmeleri ve PDF önizlemesi de bu sürümde.",
   "yama": {
    "v": "2.7.10",
    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10.dat",
@@ -21,6 +21,15 @@
     "k": "19336f344b076f9c",
     "min": "2.7.6",
     "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz."
+   },
+   {
+    "v": "2.7.17",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.17/cadra-yama-2.7.17-000775.dat",
+    "sha256": "eb69ab3fb90fc7e33ff06a983dd52548e46f8c03b3cdd5532fb7b3f3822ad8dc",
+    "sig": "38AEdxeQCtN+ad8P68fyY+j6ihO9Osq/t5F9IM3xBgwGltt3aejKiQ4ysMu56qKYfrl2Cb0Wxt5Gda/LXsZWCQ==",
+    "k": "0007756f14aa8b2c",
+    "min": "2.7.13",
+    "notes": "Kompozit CNC: açılı ve ovalli parçalar gerçek şekillerine göre iç içe yerleşir (oyuntu ve yuvarlak kenar boşluklarına başka parçalar girer, parça arası boşluk korunur); son plakalar yeniden sıkıştırılır. 2.7.16: CNC G kodu penceresinde 'Bizim makine' biçimi ve makine değerleri, ovalli parçalarda G2/G3. DXF'te ovalli parçalar, kapı geliştirmeleri ve PDF önizlemesi de bu sürümde."
    }
   ]
  },

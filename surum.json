@@ -1,8 +1,8 @@
 {
  "D": {
-  "version": "2.7.10",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/Cadra-Design-Kurulum-2.7.10.exe",
-  "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz.",
+  "version": "2.7.15",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.15/Cadra-Design-Kurulum-2.7.15.exe",
+  "notes": "Kompozit: DXF aktarımında ovalli parçalar (yay, daire, elips, spline, yaylı polyline); CNC için makineye gönderilecek G kodu (.iso, plaka başına bir dosya; derz T1, dış kesim T2, yaylar G2/G3); CNC DXF'inde gerçek yay. 2.7.14'teki kapı geliştirmeleri (dışa açılım adaptörü, baza, bölme dolgusu, C60 kanat 65, sürme DXF) ve PDF yazdırma önizlemesi de bu sürümde.",
   "yama": {
    "v": "2.7.10",
    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10.dat",
@@ -21,6 +21,15 @@
     "k": "19336f344b076f9c",
     "min": "2.7.6",
     "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz."
+   },
+   {
+    "v": "2.7.15",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.15/cadra-yama-2.7.15-000775.dat",
+    "sha256": "ea36acf9e2b068495c6aeb1a408a62e1b162c0f3ff84cb96b1f1104b04825ed8",
+    "sig": "+W8pH5iNchV5TiQUDG5gLl1siolpEbwV0L+284kOql1O+OABRMZmHFvgkEJRjmu832x3T2R2Jn8KQD5BeQxTBQ==",
+    "k": "0007756f14aa8b2c",
+    "min": "2.7.13",
+    "notes": "Kompozit: DXF aktarımında ovalli parçalar (yay, daire, elips, spline, yaylı polyline); CNC için makineye gönderilecek G kodu (.iso, plaka başına bir dosya; derz T1, dış kesim T2, yaylar G2/G3); CNC DXF'inde gerçek yay. 2.7.14'teki kapı geliştirmeleri (dışa açılım adaptörü, baza, bölme dolgusu, C60 kanat 65, sürme DXF) ve PDF yazdırma önizlemesi de bu sürümde."
    }
   ]
  },

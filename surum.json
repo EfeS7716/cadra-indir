@@ -1,8 +1,8 @@
 {
  "D": {
-  "version": "2.7.10",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/Cadra-Design-Kurulum-2.7.10.exe",
-  "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz.",
+  "version": "2.7.14",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.14/Cadra-Design-Kurulum-2.7.14.exe",
+  "notes": "Dışa açılan kapılarda ısı yalıtımlı sistemler için dışa açılım adaptörü (katalog kodlarıyla, kanat ölçüsü adaptöre göre), etek yerine 90 mm baza profili (kapıda altına çıta), kapı içi kayıtla ayrılan bölmelere ayrı dolgu (cam / lambri / panel), kapı içi kayıt çizimi ortakayıt gibi, C60 kanat 65 mm, proje DXF'inde sürmeler. 2.7.13'teki PDF yazdırma önizlemesi de bu sürümde.",
   "yama": {
    "v": "2.7.10",
    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.10/cadra-yama-2.7.10.dat",
@@ -21,6 +21,15 @@
     "k": "19336f344b076f9c",
     "min": "2.7.6",
     "notes": "Cam sipariş formunda menfezli cam boyu doğrudan 90 mm kısa verilir; nota yazılmaz."
+   },
+   {
+    "v": "2.7.14",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.14/cadra-yama-2.7.14-000775.dat",
+    "sha256": "304afacebad90e89e45c300bd50b0b157e973159aa848730b8fc8c24739e2fa1",
+    "sig": "ULYKHZXJpgR4P2qvnxfq2E3Av7dvu94AGPq0No/FA6EivMCqDNitkqUbHd4DHsaksGIuAQgmQ1mYmC7is8Z+Ag==",
+    "k": "0007756f14aa8b2c",
+    "min": "2.7.13",
+    "notes": "Dışa açılan kapılarda ısı yalıtımlı sistemler için dışa açılım adaptörü (katalog kodlarıyla, kanat ölçüsü adaptöre göre), etek yerine 90 mm baza profili (kapıda altına çıta), kapı içi kayıtla ayrılan bölmelere ayrı dolgu (cam / lambri / panel), kapı içi kayıt çizimi ortakayıt gibi, C60 kanat 65 mm, proje DXF'inde sürmeler. 2.7.13'teki PDF yazdırma önizlemesi de bu sürümde."
    }
   ]
  },

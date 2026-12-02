@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.18",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/Cadra-Design-Kurulum-2.7.18.exe",
-  "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor (düz çizgi yağmuru düzeltildi). Yeni kenar derzi aracı: dış hattın istenen boyunda önce derz açılır, sonra kesilir. DXF'te üst üste binen çizgiler kenar derzi olarak algılanır. DXF'ten katman seçerek aktarım: kesim, derz, kod (parça adı) ve adet katmanları; parçayı bölen kesim ve dışarı taşan derz uyarıları.",
+  "version": "2.7.21",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/Cadra-Design-Kurulum-2.7.21.exe",
+  "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü.",
   "yama": {
-   "v": "2.7.18",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18.dat",
-   "sha256": "04278dfc1dbce202810c448832471a9c9f4c1e34ddeba34c0e9c6ce0edd2430f",
-   "sig": "73uFqYpedwVPy6ikusQB37CQXjshAtbM9TfEqGMlZz5OWtY4zcKulZkGBCSbN5Vb0sj8GRNx4TOexPTfr4dwBg==",
+   "v": "2.7.21",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21.dat",
+   "sha256": "ae84a3e86362c1661354a0e8135ac474815dda728dde3342d5e1b00a5d678548",
+   "sig": "H4Ry9x4TvU5hL5kwo2i0WPia99fycEoScoGMr3/tAQULOBxZa7zVpd9h3qI+fqd4KxVPlD3+CmbMnQ+cUPvAAA==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+   "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
   },
   "yamalar": [
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-000775.dat",
-    "sha256": "85a4c8f3add8dcecd499dd770e0e5cc3462e5b12f01a933dc797904bca3fe26c",
-    "sig": "fZTHIjtZXO8gujl2v0g42J9EoOZKClIUjOwLKcrA+4XBiNVaPskrh+sy34WQ9Krr4xdulOgeObf3YKqU8Y7UBQ==",
+    "v": "2.7.21",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-000775.dat",
+    "sha256": "cc035f8eb26436345bd0b1f96ff037f3714608ab45a591c6e8017b101a8a0ea8",
+    "sig": "m1chC4oi20daaqUk0owAh+5sKu8KMcWWqB9GPg2+IDxfRfLl1Z7XjOI49J9ZnZ9WaG0qqFDbmlR+BOVLm0BzDw==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    },
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-19336f.dat",
-    "sha256": "801ce9b6288bdeec959f18fa9cfeffd95e638a2162a191ee9df99261e5094c47",
-    "sig": "ZOOMRkvDFHDLDMNdNfDoyw61tGrKpuQlyQau0yYb3/lhEFtW0QTIeGuYR60Z4SPznA/hweBDoxElM9NFDu4rCg==",
+    "v": "2.7.21",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-19336f.dat",
+    "sha256": "3083f50c9e59f1ae00ad36c198067277846ed06f4e9d8ac1e054f0c4e4fa06c6",
+    "sig": "6v94Bn8CtGA64MyRyCyvfPbfV1KzVEAgPJRRMBHxgZP0c1jvidRRgbyV5E7oVFsO0OXiWaopd9Ikx4lDdbYCCQ==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    }
   ]
  },

@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.18",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/Cadra-Design-Kurulum-2.7.18.exe",
-  "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor (düz çizgi yağmuru düzeltildi). Yeni kenar derzi aracı: dış hattın istenen boyunda önce derz açılır, sonra kesilir. DXF'te üst üste binen çizgiler kenar derzi olarak algılanır. DXF'ten katman seçerek aktarım: kesim, derz, kod (parça adı) ve adet katmanları; parçayı bölen kesim ve dışarı taşan derz uyarıları.",
+  "version": "2.7.19",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.19/Cadra-Design-Kurulum-2.7.19.exe",
+  "notes": "Profil kesim: iki farklı profil boyu girilebiliyor; program en az fireyi veren boyu seçiyor, gerekirse iki boyu birlikte kullanıyor. Sol panelde Projeler düğmesi; kayıtlı bir projeyi açık projeye ekleme (＋ Ekle). Delik / menfez kutusu küçüldü.",
   "yama": {
-   "v": "2.7.18",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18.dat",
-   "sha256": "04278dfc1dbce202810c448832471a9c9f4c1e34ddeba34c0e9c6ce0edd2430f",
-   "sig": "73uFqYpedwVPy6ikusQB37CQXjshAtbM9TfEqGMlZz5OWtY4zcKulZkGBCSbN5Vb0sj8GRNx4TOexPTfr4dwBg==",
+   "v": "2.7.19",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.19/cadra-yama-2.7.19.dat",
+   "sha256": "5dc67dfc5276fc41e92a3a7e8b668d59dca92ac5e53d01b40da34c23e61776cc",
+   "sig": "V7w+6SoJlJF3W8QPIMHKhoUwJ/yLihyqh8IRAcumg9cTr/vVF93KXO4EQ/GclNzCH+bUK+DcBwJXhf84AJFUCg==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+   "notes": "Profil kesim: iki farklı profil boyu girilebiliyor; program en az fireyi veren boyu seçiyor, gerekirse iki boyu birlikte kullanıyor. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
   },
   "yamalar": [
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-000775.dat",
-    "sha256": "85a4c8f3add8dcecd499dd770e0e5cc3462e5b12f01a933dc797904bca3fe26c",
-    "sig": "fZTHIjtZXO8gujl2v0g42J9EoOZKClIUjOwLKcrA+4XBiNVaPskrh+sy34WQ9Krr4xdulOgeObf3YKqU8Y7UBQ==",
+    "v": "2.7.19",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.19/cadra-yama-2.7.19-000775.dat",
+    "sha256": "eceb768b52677b0c35355a2e9fb92dc2fd60c9799743686d9ee19a1d776aaf2b",
+    "sig": "DMoN6MWOpog+ifw9DjLRh+6YRj6xG+FTnP1EN4inMMktBReKPYwZXhAh0efGZV2l1kbyEmBJ4/2TSXVSOGBEAg==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: iki farklı profil boyu girilebiliyor; program en az fireyi veren boyu seçiyor, gerekirse iki boyu birlikte kullanıyor. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    },
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-19336f.dat",
-    "sha256": "801ce9b6288bdeec959f18fa9cfeffd95e638a2162a191ee9df99261e5094c47",
-    "sig": "ZOOMRkvDFHDLDMNdNfDoyw61tGrKpuQlyQau0yYb3/lhEFtW0QTIeGuYR60Z4SPznA/hweBDoxElM9NFDu4rCg==",
+    "v": "2.7.19",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.19/cadra-yama-2.7.19-19336f.dat",
+    "sha256": "3786558ba2ea18bc776ff55999ecafa3f436d6d74e56d263ab9e5dd4691bca35",
+    "sig": "0NyolMV0VP6pvG2RLW/wlpULC5fyYK9O+H+8e1G8YKnb/Y4fmGF6G081akAqJ6G8lo0tRjHkaHVQw6fHGTutAg==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: iki farklı profil boyu girilebiliyor; program en az fireyi veren boyu seçiyor, gerekirse iki boyu birlikte kullanıyor. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    }
   ]
  },

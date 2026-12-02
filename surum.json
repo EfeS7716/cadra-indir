@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.18",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/Cadra-Design-Kurulum-2.7.18.exe",
-  "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor (düz çizgi yağmuru düzeltildi). Yeni kenar derzi aracı: dış hattın istenen boyunda önce derz açılır, sonra kesilir. DXF'te üst üste binen çizgiler kenar derzi olarak algılanır. DXF'ten katman seçerek aktarım: kesim, derz, kod (parça adı) ve adet katmanları; parçayı bölen kesim ve dışarı taşan derz uyarıları.",
+  "version": "2.7.20",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.20/Cadra-Design-Kurulum-2.7.20.exe",
+  "notes": "Profil kesim: yeni optimizasyon (daha az boy, sonuç en iyiyse işaretlenir), iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü.",
   "yama": {
-   "v": "2.7.18",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18.dat",
-   "sha256": "04278dfc1dbce202810c448832471a9c9f4c1e34ddeba34c0e9c6ce0edd2430f",
-   "sig": "73uFqYpedwVPy6ikusQB37CQXjshAtbM9TfEqGMlZz5OWtY4zcKulZkGBCSbN5Vb0sj8GRNx4TOexPTfr4dwBg==",
+   "v": "2.7.20",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.20/cadra-yama-2.7.20.dat",
+   "sha256": "7530cdedeaf7e390e7391eb2ea527e4cf8223b08dd68041f2f6225d488a24ece",
+   "sig": "X3n/LzawEO0jxdCfovRYFlv4nlaPuA+XAIOtIOpQWhIOwu1OzN4T9GQZjBMiWnK97JmQjhx997H7qv1TWKOaCw==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+   "notes": "Profil kesim: yeni optimizasyon (daha az boy, sonuç en iyiyse işaretlenir), iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
   },
   "yamalar": [
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-000775.dat",
-    "sha256": "85a4c8f3add8dcecd499dd770e0e5cc3462e5b12f01a933dc797904bca3fe26c",
-    "sig": "fZTHIjtZXO8gujl2v0g42J9EoOZKClIUjOwLKcrA+4XBiNVaPskrh+sy34WQ9Krr4xdulOgeObf3YKqU8Y7UBQ==",
+    "v": "2.7.20",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.20/cadra-yama-2.7.20-000775.dat",
+    "sha256": "0a0f7ad474091025f8403fcdb4d328888c0fdc2a566ae352516849bdb61a4b94",
+    "sig": "fIYzZF9CwotsHZU3mrVc8rv8V/wsib+qGERhQ1x54T5lu3xOCUwDMnvs0uka2zPROIDB6i7stI40AWf5pAc0CQ==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: yeni optimizasyon (daha az boy, sonuç en iyiyse işaretlenir), iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    },
    {
-    "v": "2.7.18",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.18/cadra-yama-2.7.18-19336f.dat",
-    "sha256": "801ce9b6288bdeec959f18fa9cfeffd95e638a2162a191ee9df99261e5094c47",
-    "sig": "ZOOMRkvDFHDLDMNdNfDoyw61tGrKpuQlyQau0yYb3/lhEFtW0QTIeGuYR60Z4SPznA/hweBDoxElM9NFDu4rCg==",
+    "v": "2.7.20",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.20/cadra-yama-2.7.20-19336f.dat",
+    "sha256": "bc13ba5b8972d890003391a771ae1b17bbec5214a776fefb4fc3e9f017a79ef3",
+    "sig": "lpYBp4P/unk+IJRY2DVKQ4gVGFHrcecRVhGCss4kkzhfpGmNDplT1j7x2OwZPiCDqMtofQ2eppF/vf26AqEUCw==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Kompozit: yuvarlak bölgelerdeki derzler artık eğri kalıyor; kenar derzi aracı (önce derz, sonra kesim); DXF'te üst üste binen çizgiler kenar derzi olarak algılanıyor; katman seçerek DXF aktarımı (kesim / derz / kod / adet) ve uyarılar."
+    "notes": "Profil kesim: yeni optimizasyon (daha az boy, sonuç en iyiyse işaretlenir), iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
    }
   ]
  },

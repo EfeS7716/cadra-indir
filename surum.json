@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.21",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/Cadra-Design-Kurulum-2.7.21.exe",
-  "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü.",
+  "version": "2.7.22",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.22/Cadra-Design-Kurulum-2.7.22.exe",
+  "notes": "Çift kanat arası (adaptör) ölçüsü artık sisteme kaydediliyor: Ayarlar'da değiştirip Uygula ve kapat deyince 36'ya dönme hatası giderildi. Tüm sistemlerde varsayılan 5 mm. (2.7.21: parça numaraları, 45° kesim çizimi, C60 iç içe kesim.)",
   "yama": {
-   "v": "2.7.21",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21.dat",
-   "sha256": "ae84a3e86362c1661354a0e8135ac474815dda728dde3342d5e1b00a5d678548",
-   "sig": "H4Ry9x4TvU5hL5kwo2i0WPia99fycEoScoGMr3/tAQULOBxZa7zVpd9h3qI+fqd4KxVPlD3+CmbMnQ+cUPvAAA==",
+   "v": "2.7.22",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.22/cadra-yama-2.7.22.dat",
+   "sha256": "fbca7ff2cae69b277c534d2200619644cbaede8698a85b08838b76d0ca45582c",
+   "sig": "sqHQF+Kxzxxiu5pNBsPde6zZRTxgYDcz6r5Nne19aqAXwde5ulLVoyr0l7c+MDbi8S29MN3HognBy1pgpqLXCw==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+   "notes": "Çift kanat arası (adaptör) ölçüsü artık sisteme kaydediliyor: Ayarlar'da değiştirip Uygula ve kapat deyince 36'ya dönme hatası giderildi. Tüm sistemlerde varsayılan 5 mm. (2.7.21: parça numaraları, 45° kesim çizimi, C60 iç içe kesim.)"
   },
   "yamalar": [
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-000775.dat",
-    "sha256": "cc035f8eb26436345bd0b1f96ff037f3714608ab45a591c6e8017b101a8a0ea8",
-    "sig": "m1chC4oi20daaqUk0owAh+5sKu8KMcWWqB9GPg2+IDxfRfLl1Z7XjOI49J9ZnZ9WaG0qqFDbmlR+BOVLm0BzDw==",
+    "v": "2.7.22",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.22/cadra-yama-2.7.22-000775.dat",
+    "sha256": "f7110d69f773e63c8dfc949d5294b178a22bbfd3868ecc11c18232c2c4f0e797",
+    "sig": "1WlMvKbudT4GPSR8lSLbZ6ULMol631n5gaO/eP2ouzk06T0oQY17STxXjIoJxkU1m9msNnuQs1qIFikVjJWwAw==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "Çift kanat arası (adaptör) ölçüsü artık sisteme kaydediliyor: Ayarlar'da değiştirip Uygula ve kapat deyince 36'ya dönme hatası giderildi. Tüm sistemlerde varsayılan 5 mm. (2.7.21: parça numaraları, 45° kesim çizimi, C60 iç içe kesim.)"
    },
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-19336f.dat",
-    "sha256": "3083f50c9e59f1ae00ad36c198067277846ed06f4e9d8ac1e054f0c4e4fa06c6",
-    "sig": "6v94Bn8CtGA64MyRyCyvfPbfV1KzVEAgPJRRMBHxgZP0c1jvidRRgbyV5E7oVFsO0OXiWaopd9Ikx4lDdbYCCQ==",
+    "v": "2.7.22",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.22/cadra-yama-2.7.22-19336f.dat",
+    "sha256": "3b84ab639e58657ba5c94024d806144f04888392bf3f46951cbacb78da9210c2",
+    "sig": "mKk2f4F8RuI2tM3a7JAfBE52N9CvabRIWA/5MPX0858i7vyNwVp99VbTDNmBfZtaskT6ag+7kvu0duYrCOcICw==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "Çift kanat arası (adaptör) ölçüsü artık sisteme kaydediliyor: Ayarlar'da değiştirip Uygula ve kapat deyince 36'ya dönme hatası giderildi. Tüm sistemlerde varsayılan 5 mm. (2.7.21: parça numaraları, 45° kesim çizimi, C60 iç içe kesim.)"
    }
   ]
  },

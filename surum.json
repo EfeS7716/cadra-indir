@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.21",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/Cadra-Design-Kurulum-2.7.21.exe",
-  "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü.",
+  "version": "2.7.25",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.25/Cadra-Design-Kurulum-2.7.25.exe",
+  "notes": "Müşteri onay çiziminde aynı sayfadaki pozlar aynı ölçekte çizilir (aynı yükseklikteki doğramalar yan yana aynı boyda). Cam detayına yazılan cam yapısı / kalınlığı (örn. 4+16+4) cam listesinde ve cam sipariş formunda cam özelliği olarak çıkar. Göz tipi sadeleşti: sabit kanat seçeneği kalktı, sağ / sol menteşe yalnızca kapı ve pencerede, eşikli / eşiksiz ve etek yalnızca kapıda. Sürme ekranı doğrama ekranıyla aynı düzende. Ayrıca: C60 iç içe 45° kesim yalnızca kasa ve kayıtta, adaptör ölçüsü 5 mm, program kopyalamaya karşı sertleştirildi.",
   "yama": {
-   "v": "2.7.21",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21.dat",
-   "sha256": "ae84a3e86362c1661354a0e8135ac474815dda728dde3342d5e1b00a5d678548",
-   "sig": "H4Ry9x4TvU5hL5kwo2i0WPia99fycEoScoGMr3/tAQULOBxZa7zVpd9h3qI+fqd4KxVPlD3+CmbMnQ+cUPvAAA==",
+   "v": "2.7.25",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.25/cadra-yama-2.7.25.dat",
+   "sha256": "f8c06e8d9a65afff069b3ba6efb7901db4227d1ce0f35f968b6b93ba8298bc6e",
+   "sig": "tAsRm1kIqh5bU3M3YiALHgpZBLkole1qFbbDSqFzEytI1TMH3sHZm4xNnioX3sfgbfzksWkUJHbEPwp5xvUSAQ==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+   "notes": "Müşteri onay çiziminde aynı sayfadaki pozlar aynı ölçekte çizilir (aynı yükseklikteki doğramalar yan yana aynı boyda). Cam detayına yazılan cam yapısı / kalınlığı (örn. 4+16+4) cam listesinde ve cam sipariş formunda cam özelliği olarak çıkar. Göz tipi sadeleşti: sabit kanat seçeneği kalktı, sağ / sol menteşe yalnızca kapı ve pencerede, eşikli / eşiksiz ve etek yalnızca kapıda. Sürme ekranı doğrama ekranıyla aynı düzende. Ayrıca: C60 iç içe 45° kesim yalnızca kasa ve kayıtta, adaptör ölçüsü 5 mm, program kopyalamaya karşı sertleştirildi."
   },
   "yamalar": [
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-000775.dat",
-    "sha256": "cc035f8eb26436345bd0b1f96ff037f3714608ab45a591c6e8017b101a8a0ea8",
-    "sig": "m1chC4oi20daaqUk0owAh+5sKu8KMcWWqB9GPg2+IDxfRfLl1Z7XjOI49J9ZnZ9WaG0qqFDbmlR+BOVLm0BzDw==",
+    "v": "2.7.25",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.25/cadra-yama-2.7.25-000775.dat",
+    "sha256": "229ad13361f4f77888518f06ac2f0c996dcdb5948c7d87ff8a17b5e39d94c45d",
+    "sig": "W4NLU24J8FxmkCOsRruvrJXwYm0sJBah85qZpsjbMsn/u56NAU2VYu117GO3RrXkTV61aeQgORB2niuJ3fvWCA==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "Müşteri onay çiziminde aynı sayfadaki pozlar aynı ölçekte çizilir (aynı yükseklikteki doğramalar yan yana aynı boyda). Cam detayına yazılan cam yapısı / kalınlığı (örn. 4+16+4) cam listesinde ve cam sipariş formunda cam özelliği olarak çıkar. Göz tipi sadeleşti: sabit kanat seçeneği kalktı, sağ / sol menteşe yalnızca kapı ve pencerede, eşikli / eşiksiz ve etek yalnızca kapıda. Sürme ekranı doğrama ekranıyla aynı düzende. Ayrıca: C60 iç içe 45° kesim yalnızca kasa ve kayıtta, adaptör ölçüsü 5 mm, program kopyalamaya karşı sertleştirildi."
    },
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-19336f.dat",
-    "sha256": "3083f50c9e59f1ae00ad36c198067277846ed06f4e9d8ac1e054f0c4e4fa06c6",
-    "sig": "6v94Bn8CtGA64MyRyCyvfPbfV1KzVEAgPJRRMBHxgZP0c1jvidRRgbyV5E7oVFsO0OXiWaopd9Ikx4lDdbYCCQ==",
+    "v": "2.7.25",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.25/cadra-yama-2.7.25-19336f.dat",
+    "sha256": "a7a9dbfee7f46cccc5b85e742cbc4592b53e713e5de4b0504022edfba579c5ea",
+    "sig": "FzRkeXzslP+Mxoxck/5eCNQq6te3CscWWy8Dq6AmrmSSBV5eiMdOUILTsQYzBpk6DtlN6e+wMWxWlmBbwQVKAQ==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "Müşteri onay çiziminde aynı sayfadaki pozlar aynı ölçekte çizilir (aynı yükseklikteki doğramalar yan yana aynı boyda). Cam detayına yazılan cam yapısı / kalınlığı (örn. 4+16+4) cam listesinde ve cam sipariş formunda cam özelliği olarak çıkar. Göz tipi sadeleşti: sabit kanat seçeneği kalktı, sağ / sol menteşe yalnızca kapı ve pencerede, eşikli / eşiksiz ve etek yalnızca kapıda. Sürme ekranı doğrama ekranıyla aynı düzende. Ayrıca: C60 iç içe 45° kesim yalnızca kasa ve kayıtta, adaptör ölçüsü 5 mm, program kopyalamaya karşı sertleştirildi."
    }
   ]
  },

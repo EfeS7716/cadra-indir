@@ -1,35 +1,35 @@
 {
  "D": {
-  "version": "2.7.21",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/Cadra-Design-Kurulum-2.7.21.exe",
-  "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü.",
+  "version": "2.7.26",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/Cadra-Design-Kurulum-2.7.26.exe",
+  "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar.",
   "yama": {
-   "v": "2.7.21",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21.dat",
-   "sha256": "ae84a3e86362c1661354a0e8135ac474815dda728dde3342d5e1b00a5d678548",
-   "sig": "H4Ry9x4TvU5hL5kwo2i0WPia99fycEoScoGMr3/tAQULOBxZa7zVpd9h3qI+fqd4KxVPlD3+CmbMnQ+cUPvAAA==",
+   "v": "2.7.26",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26.dat",
+   "sha256": "7da730111484381fcc8e72647f7977749b2886212dde30b202a659f132958ecc",
+   "sig": "1BJheBwxhvFZQ/l8WgaNMkvd1q/9mslwUELj0toKUnY8ZOu6fsmGJuw3sV0iSbUvCABJGdsdWcorT1WvELpXBQ==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+   "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
   },
   "yamalar": [
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-000775.dat",
-    "sha256": "cc035f8eb26436345bd0b1f96ff037f3714608ab45a591c6e8017b101a8a0ea8",
-    "sig": "m1chC4oi20daaqUk0owAh+5sKu8KMcWWqB9GPg2+IDxfRfLl1Z7XjOI49J9ZnZ9WaG0qqFDbmlR+BOVLm0BzDw==",
+    "v": "2.7.26",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26-000775.dat",
+    "sha256": "86a634adfdb0df0a3afe91164955bb8aefd158c20ca4c2ee75b61d040a85e16a",
+    "sig": "szpjC71amgkz+oceG9QZT8n5IKbqBE/Rfqop/ccPI11j9ODvPRiFhvT5RnR4dEhKyc4TrlxVtl9qdwMwyYszAA==",
     "k": "0007756f14aa8b2c",
     "min": "2.7.13",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
    },
    {
-    "v": "2.7.21",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.21/cadra-yama-2.7.21-19336f.dat",
-    "sha256": "3083f50c9e59f1ae00ad36c198067277846ed06f4e9d8ac1e054f0c4e4fa06c6",
-    "sig": "6v94Bn8CtGA64MyRyCyvfPbfV1KzVEAgPJRRMBHxgZP0c1jvidRRgbyV5E7oVFsO0OXiWaopd9Ikx4lDdbYCCQ==",
+    "v": "2.7.26",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26-19336f.dat",
+    "sha256": "14b2c07680a6df95ce41479aaf4728d7fa30efe64dd621f34ff3658f798b3236",
+    "sig": "R8g4WqvQiRVVv/NsvcqSwfskkcfd92AyUBaouvTs4mOSjoOw8bp75OrzlWa9hH3ZI4ec3Eon8liyaJ393jXYCA==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "Profil kesim: doğramadan aktarılan parçalara numara (P1.1, P1.2 …) — aynı numara doğrama çiziminde, kesim çubuklarında, föyde ve Excel'de. 45° kesimler çubukta yamuk çizilir; C60 dışı sistemlerde 45° yönü seçilir. C60'ta iç içe 45° kesimle daha az profil. Yeni optimizasyon, iki farklı profil boyu, yazarken gecikme giderildi. Sol panelde Projeler düğmesi; kayıtlı projeyi açık projeye ekleme. Delik / menfez kutusu küçüldü."
+    "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
    }
   ]
  },

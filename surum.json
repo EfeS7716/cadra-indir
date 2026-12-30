@@ -1,35 +1,44 @@
 {
  "D": {
-  "version": "2.7.26",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/Cadra-Design-Kurulum-2.7.26.exe",
-  "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar.",
+  "version": "2.7.34",
+  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/Cadra-Design-Kurulum-2.7.34.exe",
+  "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı.",
   "yama": {
-   "v": "2.7.26",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26.dat",
-   "sha256": "7da730111484381fcc8e72647f7977749b2886212dde30b202a659f132958ecc",
-   "sig": "1BJheBwxhvFZQ/l8WgaNMkvd1q/9mslwUELj0toKUnY8ZOu6fsmGJuw3sV0iSbUvCABJGdsdWcorT1WvELpXBQ==",
+   "v": "2.7.34",
+   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34.dat",
+   "sha256": "b64aa3eaeb6718b66157fe9f831af33cdcd2e62e372fb7edf095d0656c471866",
+   "sig": "HSlKm2xT1475hP3VVkcandOAR/64jDIEfdpeuhmWQlXFoHqQSZiwM1HJZ1v2YCAAyuNIgd4/BFeoFLB5FHVrCA==",
    "k": "53711583a909ca84",
    "min": "2.6.0",
-   "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
+   "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
   },
   "yamalar": [
    {
-    "v": "2.7.26",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26-000775.dat",
-    "sha256": "86a634adfdb0df0a3afe91164955bb8aefd158c20ca4c2ee75b61d040a85e16a",
-    "sig": "szpjC71amgkz+oceG9QZT8n5IKbqBE/Rfqop/ccPI11j9ODvPRiFhvT5RnR4dEhKyc4TrlxVtl9qdwMwyYszAA==",
-    "k": "0007756f14aa8b2c",
-    "min": "2.7.13",
-    "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
-   },
-   {
-    "v": "2.7.26",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.26/cadra-yama-2.7.26-19336f.dat",
-    "sha256": "14b2c07680a6df95ce41479aaf4728d7fa30efe64dd621f34ff3658f798b3236",
-    "sig": "R8g4WqvQiRVVv/NsvcqSwfskkcfd92AyUBaouvTs4mOSjoOw8bp75OrzlWa9hH3ZI4ec3Eon8liyaJ393jXYCA==",
+    "v": "2.7.34",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-19336f.dat",
+    "sha256": "4b53ca218ea3eb07bd7b85722ad1a7c91364b161afed22270f37e839f19569b2",
+    "sig": "zIRPwECcQhS3IGxVKlPI7B+fen4Czs92fWt5MtbCcDIXNWkx6XlQqvg9v4emPbDr37vBBL+4GGaFUE8Js6NtCQ==",
     "k": "19336f344b076f9c",
     "min": "2.7.6",
-    "notes": "3D Kompozit modu: çizdiğiniz kompozitleri 3 boyuta aktarıp derzlerinden katlayın (derze açı verin, elle bükün ya da hepsini 90° katlayın); birden fazla paneli aynı ekranda yan yana getirin; köşe kesim/gönye seçenekleri, çarpışma uyarısı, sabit yüz. Katlama föyü (açınım + derz tablosu + ön/arka görünüş), 3D DXF ve PNG çıktısı. Albond kaplama seçici (gerçek 5000 serisi kartelası): ahşap desen, gümüş/altın ayna, metalik/inci/parlak yüzeyler ve RAL renkler; föyde Albond kodu yazar."
+    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
+   },
+   {
+    "v": "2.7.34",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-000775.dat",
+    "sha256": "bc344e70d57e15f9f1e6ca7c23e097a2b21490f576afcdaf6595e577b6aeef3e",
+    "sig": "j8g1xvFkpn+WVnFI9on6gNyeAA8osB+yyIqT5e4/0n/yXSmvXktANw9JEnlKAAZYI5PIRmUVuJRU6iaVKaOLBQ==",
+    "k": "0007756f14aa8b2c",
+    "min": "2.7.13",
+    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
+   },
+   {
+    "v": "2.7.34",
+    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-5628f4.dat",
+    "sha256": "7b24e02ee6e6431921933fa47ab1504120d535fe706fdc3a19ea9d1ae2b4c231",
+    "sig": "Kod5qMJ76v7bXZ1v3NjlYPg+ZEu6MKh/M96gA250N9JqEb2BHyrre/pkyqFsf3tJdInJEdGE4tH4usmElzn/CQ==",
+    "k": "5628f445d85d955a",
+    "min": "2.7.26",
+    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
    }
   ]
  },

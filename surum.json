@@ -1,55 +1,64 @@
 {
- "D": {
-  "version": "2.7.34",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/Cadra-Design-Kurulum-2.7.34.exe",
-  "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı.",
-  "yama": {
-   "v": "2.7.34",
-   "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34.dat",
-   "sha256": "b64aa3eaeb6718b66157fe9f831af33cdcd2e62e372fb7edf095d0656c471866",
-   "sig": "HSlKm2xT1475hP3VVkcandOAR/64jDIEfdpeuhmWQlXFoHqQSZiwM1HJZ1v2YCAAyuNIgd4/BFeoFLB5FHVrCA==",
-   "k": "53711583a909ca84",
-   "min": "2.6.0",
-   "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
-  },
-  "yamalar": [
-   {
-    "v": "2.7.34",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-19336f.dat",
-    "sha256": "4b53ca218ea3eb07bd7b85722ad1a7c91364b161afed22270f37e839f19569b2",
-    "sig": "zIRPwECcQhS3IGxVKlPI7B+fen4Czs92fWt5MtbCcDIXNWkx6XlQqvg9v4emPbDr37vBBL+4GGaFUE8Js6NtCQ==",
-    "k": "19336f344b076f9c",
-    "min": "2.7.6",
-    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
-   },
-   {
-    "v": "2.7.34",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-000775.dat",
-    "sha256": "bc344e70d57e15f9f1e6ca7c23e097a2b21490f576afcdaf6595e577b6aeef3e",
-    "sig": "j8g1xvFkpn+WVnFI9on6gNyeAA8osB+yyIqT5e4/0n/yXSmvXktANw9JEnlKAAZYI5PIRmUVuJRU6iaVKaOLBQ==",
-    "k": "0007756f14aa8b2c",
-    "min": "2.7.13",
-    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
-   },
-   {
-    "v": "2.7.34",
-    "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.34/cadra-yama-2.7.34-5628f4.dat",
-    "sha256": "7b24e02ee6e6431921933fa47ab1504120d535fe706fdc3a19ea9d1ae2b4c231",
-    "sig": "Kod5qMJ76v7bXZ1v3NjlYPg+ZEu6MKh/M96gA250N9JqEb2BHyrre/pkyqFsf3tJdInJEdGE4tH4usmElzn/CQ==",
-    "k": "5628f445d85d955a",
-    "min": "2.7.26",
-    "notes": "PVC markaları: Enderpen, Europen ve Saray Selective 76 — ürün kodları ve kesit çizimleriyle. Alüminyum ve PVC markaları ayrıldı."
-   }
-  ]
- },
- "M": {
-  "version": "1.1.3",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v1.1.3/Cadra-Mobilya-Kurulum-1.1.3.exe",
-  "notes": ""
- },
- "R": {
-  "version": "1.1.3",
-  "url": "https://github.com/EfeS7716/cadra-indir/releases/download/v1.1.3/Cadra-Render-Kurulum-1.1.3.exe",
-  "notes": ""
- }
+    "D":  {
+              "version":  "2.7.35",
+              "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/Cadra-Design-Kurulum-2.7.35.exe",
+              "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle.",
+              "yama":  {
+                           "v":  "2.7.35",
+                           "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35.dat",
+                           "sha256":  "811a26f4b4060f954410c923ee2994dc139d36ae0698499876c0820d2e00ef67",
+                           "sig":  "MfkjNp/+MSn0bp4yDMPXiEDEPfJtPABf7D68tSplxv/Da88z6TqRlg6mxk0XjT5LVh+ErKFOQ81V/FhacHHTBQ==",
+                           "k":  "53711583a909ca84",
+                           "min":  "2.6.0",
+                           "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                       },
+              "yamalar":  [
+                              {
+                                  "v":  "2.7.35",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-19336f.dat",
+                                  "sha256":  "f3b18a44a280f032f5cad9737dc42610906bf92684f490dd403de5709cd81a17",
+                                  "sig":  "y3tYzcFRTs0trtd7+BITYsml0TyIlJaGig+Th9A2OppeFyvUJG4Ehh8nBhPTJ/wLgZE7kTEWj2ynW0tSZ00ADg==",
+                                  "k":  "19336f344b076f9c",
+                                  "min":  "2.7.6",
+                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                              },
+                              {
+                                  "v":  "2.7.35",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-000775.dat",
+                                  "sha256":  "21b920f3ac66496b5fda306efea639c11dfda645be4324129ba095f159feb92b",
+                                  "sig":  "6MYzXHfJN8Kg3Xn3Pwn0W7/4EtjwFa2yAUGIyqp4Xk1Wcn2a/9On2hcKzTisdLBGcsEzPxQjqDWnm4dOGvjNBg==",
+                                  "k":  "0007756f14aa8b2c",
+                                  "min":  "2.7.13",
+                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                              },
+                              {
+                                  "v":  "2.7.35",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-5628f4.dat",
+                                  "sha256":  "39e30a1a7d95432126294becec75b4b05b1cac1dac7d91947ecba8ab69ef6ea4",
+                                  "sig":  "+G+Ix47mfoRb8zhaIBUg5r4UCs/6tgUQC0JkLahOdgAOhJl+Ib1pioFmbnUnkIhSVw3b5tiXQdX0wiYMmszhDQ==",
+                                  "k":  "5628f445d85d955a",
+                                  "min":  "2.7.26",
+                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                              },
+                              {
+                                  "v":  "2.7.35",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-b5d071.dat",
+                                  "sha256":  "9ba880bc0b74c098c94d242e8ab577da007bb97b846b321a01be6ed6404ac275",
+                                  "sig":  "Ph3yMz2XCA8AVAluCNwFpgXBnVRWdcri+3cTHGmo+iI9NhtCEkTUMG0g6HhAxbrqP09NNbauyKLbwBBtzg60CA==",
+                                  "k":  "b5d0719ff4cee443",
+                                  "min":  "2.7.34",
+                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                              }
+                          ]
+          },
+    "M":  {
+              "version":  "1.1.3",
+              "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v1.1.3/Cadra-Mobilya-Kurulum-1.1.3.exe",
+              "notes":  ""
+          },
+    "R":  {
+              "version":  "1.1.3",
+              "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v1.1.3/Cadra-Render-Kurulum-1.1.3.exe",
+              "notes":  ""
+          }
 }

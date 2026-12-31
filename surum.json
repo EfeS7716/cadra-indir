@@ -1,53 +1,62 @@
 {
     "D":  {
-              "version":  "2.7.35",
-              "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/Cadra-Design-Kurulum-2.7.35.exe",
-              "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle.",
+              "version":  "2.7.37",
+              "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/Cadra-Design-Kurulum-2.7.37.exe",
+              "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama",
               "yama":  {
-                           "v":  "2.7.35",
-                           "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35.dat",
-                           "sha256":  "811a26f4b4060f954410c923ee2994dc139d36ae0698499876c0820d2e00ef67",
-                           "sig":  "MfkjNp/+MSn0bp4yDMPXiEDEPfJtPABf7D68tSplxv/Da88z6TqRlg6mxk0XjT5LVh+ErKFOQ81V/FhacHHTBQ==",
+                           "v":  "2.7.37",
+                           "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37.dat",
+                           "sha256":  "c1ffb6954e6a66f0fc33dca79dab4bc068008645af1821255ff73af74131c84d",
+                           "sig":  "LSBwSnv9NORA0HwASb0Ul9LkJcImtsv+IN3k6FkU9VT3cmxCBr6TN398KaTOtFmPb/f/huYrSPU0TPr/6y6lDQ==",
                            "k":  "53711583a909ca84",
                            "min":  "2.6.0",
-                           "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                           "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
                        },
               "yamalar":  [
                               {
-                                  "v":  "2.7.35",
-                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-19336f.dat",
-                                  "sha256":  "f3b18a44a280f032f5cad9737dc42610906bf92684f490dd403de5709cd81a17",
-                                  "sig":  "y3tYzcFRTs0trtd7+BITYsml0TyIlJaGig+Th9A2OppeFyvUJG4Ehh8nBhPTJ/wLgZE7kTEWj2ynW0tSZ00ADg==",
+                                  "v":  "2.7.37",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37-19336f.dat",
+                                  "sha256":  "9b4358220edec8ece6ea569b734f309c877c70c1f5d17d850d89fe6773ded2e2",
+                                  "sig":  "OmMR+oe4mpQoPhKT82cmwgMdTTMNBpsGP+HlepR+gIXFnac2ZvYQ3VhapjHHnvkYJ92hpCs6nHOj916cBC7BAw==",
                                   "k":  "19336f344b076f9c",
                                   "min":  "2.7.6",
-                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                                  "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
                               },
                               {
-                                  "v":  "2.7.35",
-                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-000775.dat",
-                                  "sha256":  "21b920f3ac66496b5fda306efea639c11dfda645be4324129ba095f159feb92b",
-                                  "sig":  "6MYzXHfJN8Kg3Xn3Pwn0W7/4EtjwFa2yAUGIyqp4Xk1Wcn2a/9On2hcKzTisdLBGcsEzPxQjqDWnm4dOGvjNBg==",
+                                  "v":  "2.7.37",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37-000775.dat",
+                                  "sha256":  "3ca529a3273a3654cb69fb116a5e71d37a5386a7ad41547d33c115e6a06eb366",
+                                  "sig":  "qNNUskw2ejhqwk5OttQoEHLL2AEl0DjIkQg7Lz8AAlKltYyLiMvLUi2+8lFwA5PdpPOB3Xlc+X7GGelGB8JmDg==",
                                   "k":  "0007756f14aa8b2c",
                                   "min":  "2.7.13",
-                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                                  "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
                               },
                               {
-                                  "v":  "2.7.35",
-                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-5628f4.dat",
-                                  "sha256":  "39e30a1a7d95432126294becec75b4b05b1cac1dac7d91947ecba8ab69ef6ea4",
-                                  "sig":  "+G+Ix47mfoRb8zhaIBUg5r4UCs/6tgUQC0JkLahOdgAOhJl+Ib1pioFmbnUnkIhSVw3b5tiXQdX0wiYMmszhDQ==",
+                                  "v":  "2.7.37",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37-5628f4.dat",
+                                  "sha256":  "f8951d30b2512670f199ad676cb666cd37484c5238c10de2fb18e2efe79c7dd8",
+                                  "sig":  "rlDyR3HFR6lQcaUOCwrl0HXXe3RHQHh7miPYsjAY/gwVAN5hHr4O3yajtHlpoDbzq53bXPco0DsbKN6t2Z1AAw==",
                                   "k":  "5628f445d85d955a",
                                   "min":  "2.7.26",
-                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                                  "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
                               },
                               {
-                                  "v":  "2.7.35",
-                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.35/cadra-yama-2.7.35-b5d071.dat",
-                                  "sha256":  "9ba880bc0b74c098c94d242e8ab577da007bb97b846b321a01be6ed6404ac275",
-                                  "sig":  "Ph3yMz2XCA8AVAluCNwFpgXBnVRWdcri+3cTHGmo+iI9NhtCEkTUMG0g6HhAxbrqP09NNbauyKLbwBBtzg60CA==",
+                                  "v":  "2.7.37",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37-b5d071.dat",
+                                  "sha256":  "42c70611e422f1e9e4f8cd60b1dce009152575f6c713907bffc33db750437e25",
+                                  "sig":  "mwnI5+zhL4NeCwnbOtEvWc4Ub9uYHJBrA8Q81icAjrkW5IFLpGSDEHfiSy1kKiIRH/guJcuoMYZqAoSK+s6yCA==",
                                   "k":  "b5d0719ff4cee443",
                                   "min":  "2.7.34",
-                                  "notes":  "Kurtoğlu (40C, 47C, 58C, 58T, 59T, 60T, 64T, 65T) ve Ersaş (F55, F55N, F65, Pascal 45/60/60N/77, ER-60) alüminyum sistemleri — ürün kodları, kg/m ve kesit çizimleriyle."
+                                  "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
+                              },
+                              {
+                                  "v":  "2.7.37",
+                                  "url":  "https://github.com/EfeS7716/cadra-indir/releases/download/v2.7.37/cadra-yama-2.7.37-8986e5.dat",
+                                  "sha256":  "1b15fadf5d1c64d3d2449aee87fd1f7058fd1a70e075954a4a11807fcb05f011",
+                                  "sig":  "OCuuAybmHMsy/RwzZcdIXGB7hdLUk5LYcykzSddshyjy0I9pHqmCvskqO+tW51Z9iFc1l20Fsp1d+mwq6G2zAA==",
+                                  "k":  "8986e5c83bec79ef",
+                                  "min":  "2.7.35",
+                                  "notes":  "Zahit Alüminyum (7 sistem), desteğe proje gönderme, şifreli bulut yedek ve internetten lisans doğrulama"
                               }
                           ]
           },
